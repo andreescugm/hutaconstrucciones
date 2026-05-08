@@ -1,0 +1,199 @@
+════════════════════════════════════════════════════════════════
+  HUTA CONSTRUCCIONES — FOTOS QUE TIENES QUE SUBIR
+════════════════════════════════════════════════════════════════
+
+Sube cada foto con el nombre exacto que aparece abajo, en la
+carpeta indicada. Si una foto no está, la web muestra un fondo
+neutro con la indicación "Foto pendiente" — no se rompe nada.
+
+Recomendaciones generales:
+- Formato: JPG (mejor que PNG para fotos)
+- Calidad: 80-85% (buen equilibrio nitidez/peso)
+- Sin filtros de Instagram. Sin marca de agua.
+- Luz natural si es posible.
+- Mejor fotos reales aunque no sean perfectas, que renders.
+
+
+────────────────────────────────────────────────────────────────
+  1. FOTO PRINCIPAL DEL HERO  (la más importante)
+────────────────────────────────────────────────────────────────
+  Archivo:    img/hero.jpg
+  Tamaño:     1920×1280 px mínimo  (horizontal)
+  Ratio:      3:2 horizontal
+  Tipo:       Una de estas opciones, en orden de preferencia:
+              a) Manos trabajando: paleta, llana, cinta métrica,
+                 nivel láser sobre una pared. Plano cerrado.
+              b) Una obra terminada espectacular: salón con suelo
+                 nuevo, cocina abierta, baño moderno con buena luz.
+              c) Una obra en proceso: estructura limpia, herramienta
+                 ordenada, ambiente serio.
+  Tono:       Apagado, no demasiado iluminado. Mejor con sombras.
+  IMPORTANTE: La parte izquierda de la foto debe tener zona "limpia"
+              (pared lisa, sombra) porque encima va el texto blanco.
+
+
+────────────────────────────────────────────────────────────────
+  2. FOTO DEL SERVICIO PRINCIPAL (Reformas integrales)
+────────────────────────────────────────────────────────────────
+  Archivo:    img/reforma-integral.jpg
+  Tamaño:     1200×1400 px mínimo  (vertical o cuadrado)
+  Tipo:       UNA reforma integral terminada que esté espectacular.
+              Salón, cocina abierta o un plano amplio con suelo y
+              pared nuevos. Lo mejor que tengas de una vivienda
+              completa.
+  Dato extra: Si tienes una sola foto que valga "para el cartel",
+              esta es. Es la que más impacta dentro del scroll.
+
+
+────────────────────────────────────────────────────────────────
+  3. FOTO DEL FUNDADOR
+────────────────────────────────────────────────────────────────
+  Archivo:    img/fundador.jpg
+  Tamaño:     1200×1500 px mínimo  (vertical)
+  Ratio:      4:5 vertical
+  Tipo:       FOTO REAL EN OBRA. NO en estudio. NO con traje.
+              Idealmente:
+              - Ropa de trabajo
+              - Pared o estructura de fondo (no pared blanca limpia)
+              - Mirada directa a cámara o concentrado en una tarea
+              - Sin sonrisa exagerada — postura tranquila
+  Por qué:    Un albañil con 25 años no pega con foto de oficina.
+              La autenticidad es el activo de confianza.
+  Truco:      Una foto hecha con móvil en buena luz natural funciona
+              mejor que una de estudio mal hecha. No la sobre-edites.
+
+
+────────────────────────────────────────────────────────────────
+  4. GALERÍA DE TRABAJOS  (8 fotos)
+────────────────────────────────────────────────────────────────
+  Carpeta:    img/trabajos/
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ work-1.jpg   GRANDE — protagonista de la galería         │
+  │ Tamaño:     1600×1100 px  (horizontal 3:2)               │
+  │ Categoría:  Reforma integral                             │
+  │ Sugerencia: La mejor reforma integral que hayas hecho.   │
+  │             Plano amplio (salón + cocina, recibidor con  │
+  │             vistas...). Esta foto domina la galería.     │
+  └──────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ work-2.jpg   normal                                      │
+  │ Tamaño:     900×900 px  (cuadrado)                       │
+  │ Categoría:  Baño                                         │
+  │ Sugerencia: Baño completo con plato de ducha de obra,    │
+  │             alicatado bien hecho.                        │
+  └──────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ work-3.jpg   normal                                      │
+  │ Tamaño:     900×900 px  (cuadrado)                       │
+  │ Categoría:  Cocina                                       │
+  │ Sugerencia: Cocina terminada. Plano que muestre encimera │
+  │             y muebles altos.                             │
+  └──────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ work-4.jpg   ANCHA                                       │
+  │ Tamaño:     1600×800 px  (horizontal 2:1)                │
+  │ Categoría:  Suelo                                        │
+  │ Sugerencia: Plano de suelo nuevo (tarima o porcelánico)  │
+  │             con buena perspectiva, mostrando varios m².  │
+  └──────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ work-5.jpg   ALTA                                        │
+  │ Tamaño:     900×1400 px  (vertical 9:14)                 │
+  │ Categoría:  Reforma integral                             │
+  │ Sugerencia: Detalle vertical: paso a otra estancia,      │
+  │             puerta corredera, escalera, columna...       │
+  └──────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ work-6.jpg   normal                                      │
+  │ Tamaño:     900×900 px  (cuadrado)                       │
+  │ Categoría:  Baño                                         │
+  │ Sugerencia: Otro baño distinto al work-2: aseo de        │
+  │             cortesía, microcemento, lavabo suspendido... │
+  └──────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ work-7.jpg   normal                                      │
+  │ Tamaño:     900×900 px  (cuadrado)                       │
+  │ Categoría:  Cocina                                       │
+  │ Sugerencia: Otra cocina distinta a la 3: rústica,        │
+  │             con isla, distinto estilo.                   │
+  └──────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────┐
+  │ work-8.jpg   ANCHA                                       │
+  │ Tamaño:     1600×800 px  (horizontal 2:1)                │
+  │ Categoría:  Reforma integral                             │
+  │ Sugerencia: Otro plano amplio de vivienda. Salón con     │
+  │             cocina abierta funciona muy bien.            │
+  └──────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────
+  RESUMEN — CHECKLIST PARA SUBIR
+────────────────────────────────────────────────────────────────
+
+  /img/
+    ☐ hero.jpg                        (1 foto)
+    ☐ reforma-integral.jpg            (1 foto)
+    ☐ fundador.jpg                    (1 foto)
+    /trabajos/
+      ☐ work-1.jpg   integral · grande
+      ☐ work-2.jpg   baño · cuadrado
+      ☐ work-3.jpg   cocina · cuadrado
+      ☐ work-4.jpg   suelo · ancha
+      ☐ work-5.jpg   integral · vertical alta
+      ☐ work-6.jpg   baño · cuadrado
+      ☐ work-7.jpg   cocina · cuadrado
+      ☐ work-8.jpg   integral · ancha
+
+  Total: 11 fotos.
+
+  Mínimo viable para arrancar: hero.jpg + fundador.jpg + 3 trabajos.
+  El resto van apareciendo a medida que las subas.
+
+
+────────────────────────────────────────────────────────────────
+  CONSEJOS DE FOTO (cinco minutos de lectura, mucho impacto)
+────────────────────────────────────────────────────────────────
+
+  1. LUZ NATURAL siempre que se pueda. Cortinas abiertas, persianas
+     subidas. Si entra mucho sol directo, dispara a contraluz suave
+     o espera a que pase.
+
+  2. ORDEN antes de disparar. Quita herramientas, cables, basura.
+     Una habitación recogida vale 10× más que la misma con cosas.
+
+  3. FOTOS RECTAS. Apoya el móvil contra una pared o usa la
+     cuadrícula del móvil para que las paredes salgan paralelas.
+     Las fotos torcidas matan la sensación de buen oficio.
+
+  4. PLANOS AMPLIOS, no detalles. Un baño entero impacta más que
+     un primer plano de un grifo.
+
+  5. ANTES Y DESPUÉS si los tienes — son oro puro. Si más adelante
+     quieres añadirlos, podemos crear una sección dedicada.
+
+  6. NO RETOQUES con filtros de Instagram. Solo recorta y endereza.
+     La gente confía en lo real, desconfía de lo demasiado bonito.
+
+  7. MÓVIL MODERNO sirve. Un iPhone o Android de los últimos 4 años
+     hace fotos suficientemente buenas para una web profesional.
+     No hace falta cámara réflex.
+
+
+────────────────────────────────────────────────────────────────
+  CUANDO TENGAS LAS FOTOS
+────────────────────────────────────────────────────────────────
+
+  Solo tienes que arrastrarlas a la carpeta img/ con el nombre
+  correcto. La web las recoge automáticamente — no hay que tocar
+  código.
+
+  Si una foto no está, la web no se rompe: muestra un fondo
+  neutro con "Foto pendiente". Puedes ir subiendo poco a poco.
